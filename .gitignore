@@ -1,0 +1,16 @@
+Ignore the virtual environment folder
+venv/
+
+Ignore Python cache files
+pycache/
+*.pyc
+
+Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+Ignore generated data files
+data/
+
+Ignore utility scripts and backup files
+recreate_history.sh
+*.bak
